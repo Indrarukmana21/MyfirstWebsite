@@ -1,0 +1,141 @@
+/* ── Base ── */
+body {
+  background-color: #0f1117;
+  color: #e0e0e0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+/* ── Status Cards ── */
+.status-card {
+  background-color: #1a1d27;
+  border: 1px solid #2e3148;
+  border-radius: 12px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.status-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+.status-card .card-icon {
+  font-size: 2.2rem;
+  display: block;
+  margin-bottom: 0.4rem;
+  color: #6c757d;
+}
+.status-card .card-label {
+  font-size: 0.85rem;
+  color: #9aa0b4;
+  margin-bottom: 0.25rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.status-card .card-status-text {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+/* ── Card states ── */
+.status-ok .card-icon,
+.status-ok .card-status-text { color: #22c55e; }
+.status-ok { border-color: #22c55e44 !important; }
+
+.status-degraded .card-icon,
+.status-degraded .card-status-text { color: #f59e0b; }
+.status-degraded { border-color: #f59e0b44 !important; }
+
+.status-down .card-icon,
+.status-down .card-status-text { color: #ef4444; }
+.status-down { border-color: #ef444444 !important; }
+
+/* ── Detail cards ── */
+.detail-card {
+  background-color: #1a1d27;
+  border: 1px solid #2e3148;
+  border-radius: 10px;
+}
+.detail-card .card-header {
+  background-color: #1e2235;
+  border-bottom: 1px solid #2e3148;
+  font-size: 0.9rem;
+  padding: 0.6rem 1rem;
+}
+
+/* ── Tables ── */
+.table-dark {
+  --bs-table-bg: transparent;
+  --bs-table-striped-bg: #1e2235;
+  color: #cdd3e0;
+  font-size: 0.82rem;
+}
+.table-dark th {
+  color: #9aa0b4;
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #2e3148;
+}
+.table-dark td {
+  border-color: #252942;
+  vertical-align: middle;
+  padding: 0.45rem 0.75rem;
+}
+
+/* ── Status badges in tables ── */
+.badge-ok    { background: #22c55e22; color: #22c55e; border: 1px solid #22c55e55; }
+.badge-warn  { background: #f59e0b22; color: #f59e0b; border: 1px solid #f59e0b55; }
+.badge-fail  { background: #ef444422; color: #ef4444; border: 1px solid #ef444455; }
+
+.status-pill {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* ── Overall badge ── */
+#overall-badge.ok       { background: #22c55e; color: #000; }
+#overall-badge.degraded { background: #f59e0b; color: #000; }
+#overall-badge.down     { background: #ef4444; color: #fff; }
+
+/* ── Spinner overlay ── */
+#spinner-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* ── Controls ── */
+.form-control, .input-group-text {
+  font-size: 0.85rem;
+}
+
+/* ── Navbar ── */
+.navbar {
+  border-bottom: 1px solid #2e3148;
+}
+
+/* ── WAN detail box ── */
+#wan-detail .wan-row {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+#wan-detail .wan-item label {
+  font-size: 0.75rem;
+  color: #9aa0b4;
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+#wan-detail .wan-item span {
+  font-size: 1rem;
+  font-weight: 600;
+}
